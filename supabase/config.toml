@@ -1,0 +1,8 @@
+[functions.generate-discovery-questions]
+verify_jwt = true
+
+[functions.generate-plan]
+verify_jwt = true
+
+[functions.approve-plan]
+verify_jwt = true
